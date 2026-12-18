@@ -1,4 +1,7 @@
 # 7b) Implemenatation of go-back-n protocol - Selective repeat
+## Name: SATHISH S
+## Reg No: 212223063006
+## Date: 08-12-2026
 
 📡 Implementation of Go-Back-N Protocol – Selective Repeat
 
@@ -61,8 +64,9 @@ void main() {
     printf("\n\nALL FRAMES RECEIVED SUCCESSFULLY\n\n");
 }
 
-🖥️ Sample Output
-<img width="1236" height="1108" alt="code block 2" src="https://github.com/user-attachments/assets/49621d52-6eda-4d7e-85e0-49a6ad75a1d6" />
+🖥️  Output
+<img width="1647" height="875" alt="image" src="https://github.com/user-attachments/assets/86791026-59ca-4c4c-892e-976d85835720" />
+
 
 ✅ Result
 
